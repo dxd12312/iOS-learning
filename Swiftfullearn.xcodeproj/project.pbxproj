@@ -7,6 +7,11 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		B1C3FA5F2DBDC58600E4016A /* NavigationStackBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1C3FA5E2DBDC58600E4016A /* NavigationStackBootcamp.swift */; };
+		B1E8E0052D5B30EB00CFDD1E /* TextEditorBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1E8E0042D5B30EB00CFDD1E /* TextEditorBootcamp.swift */; };
+		B1E8E0072D5B320200CFDD1E /* ToggleBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1E8E0062D5B320200CFDD1E /* ToggleBootcamp.swift */; };
+		B1E8E0092D5B32A500CFDD1E /* StepperBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1E8E0082D5B32A500CFDD1E /* StepperBootcamp.swift */; };
+		B1E8E00B2D5B331600CFDD1E /* SliderBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1E8E00A2D5B331600CFDD1E /* SliderBootcamp.swift */; };
 		ED1662EB2A394DF300F1EA0B /* BindingBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED1662EA2A394DF300F1EA0B /* BindingBootcamp.swift */; };
 		ED1662ED2A39509300F1EA0B /* ConditionalBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED1662EC2A39509300F1EA0B /* ConditionalBootcamp.swift */; };
 		ED1662EF2A3954B900F1EA0B /* TernaryBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED1662EE2A3954B900F1EA0B /* TernaryBootcamp.swift */; };
@@ -18,9 +23,7 @@
 		ED1F0E3E2A172965008C435D /* GridBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED1F0E3D2A172965008C435D /* GridBootcamp.swift */; };
 		ED1F0E402A175979008C435D /* SafeAreaBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED1F0E3F2A175979008C435D /* SafeAreaBootcamp.swift */; };
 		ED29C2162A3D921200004FD2 /* ViewModelBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED29C2152A3D921200004FD2 /* ViewModelBootcamp.swift */; };
-		ED35B81229A6F9FA0042C207 /* GradlientsBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED35B81129A6F9FA0042C207 /* GradlientsBootcamp.swift */; };
 		ED35B81429A7022D0042C207 /* iconsBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED35B81329A7022D0042C207 /* iconsBootcamp.swift */; };
-		ED35B81629A706890042C207 /* iconfont.ttf in Resources */ = {isa = PBXBuildFile; fileRef = ED35B81529A706890042C207 /* iconfont.ttf */; };
 		ED35B81929A70ACD0042C207 /* ImageBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED35B81829A70ACD0042C207 /* ImageBootcamp.swift */; };
 		ED35B81B29A711FA0042C207 /* FrameBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED35B81A29A711FA0042C207 /* FrameBootcamp.swift */; };
 		ED4E18BB2A3BFB0E0029CB48 /* AlertBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED4E18BA2A3BFB0E0029CB48 /* AlertBootcamp.swift */; };
@@ -67,6 +70,11 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		B1C3FA5E2DBDC58600E4016A /* NavigationStackBootcamp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NavigationStackBootcamp.swift; sourceTree = "<group>"; };
+		B1E8E0042D5B30EB00CFDD1E /* TextEditorBootcamp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TextEditorBootcamp.swift; sourceTree = "<group>"; };
+		B1E8E0062D5B320200CFDD1E /* ToggleBootcamp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToggleBootcamp.swift; sourceTree = "<group>"; };
+		B1E8E0082D5B32A500CFDD1E /* StepperBootcamp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StepperBootcamp.swift; sourceTree = "<group>"; };
+		B1E8E00A2D5B331600CFDD1E /* SliderBootcamp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SliderBootcamp.swift; sourceTree = "<group>"; };
 		ED1662EA2A394DF300F1EA0B /* BindingBootcamp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BindingBootcamp.swift; sourceTree = "<group>"; };
 		ED1662EC2A39509300F1EA0B /* ConditionalBootcamp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConditionalBootcamp.swift; sourceTree = "<group>"; };
 		ED1662EE2A3954B900F1EA0B /* TernaryBootcamp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TernaryBootcamp.swift; sourceTree = "<group>"; };
@@ -78,9 +86,7 @@
 		ED1F0E3D2A172965008C435D /* GridBootcamp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GridBootcamp.swift; sourceTree = "<group>"; };
 		ED1F0E3F2A175979008C435D /* SafeAreaBootcamp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SafeAreaBootcamp.swift; sourceTree = "<group>"; };
 		ED29C2152A3D921200004FD2 /* ViewModelBootcamp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewModelBootcamp.swift; sourceTree = "<group>"; };
-		ED35B81129A6F9FA0042C207 /* GradlientsBootcamp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = GradlientsBootcamp.swift; path = ../../GradlientsBootcamp.swift; sourceTree = "<group>"; };
 		ED35B81329A7022D0042C207 /* iconsBootcamp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = iconsBootcamp.swift; sourceTree = "<group>"; };
-		ED35B81529A706890042C207 /* iconfont.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; name = iconfont.ttf; path = ../../../Downloads/font_3885992_su7w9s0lv58/iconfont.ttf; sourceTree = "<group>"; };
 		ED35B81729A706EF0042C207 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		ED35B81829A70ACD0042C207 /* ImageBootcamp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageBootcamp.swift; sourceTree = "<group>"; };
 		ED35B81A29A711FA0042C207 /* FrameBootcamp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FrameBootcamp.swift; sourceTree = "<group>"; };
@@ -159,10 +165,8 @@
 			isa = PBXGroup;
 			children = (
 				ED35B81729A706EF0042C207 /* Info.plist */,
-				ED35B81129A6F9FA0042C207 /* GradlientsBootcamp.swift */,
 				ED35B81329A7022D0042C207 /* iconsBootcamp.swift */,
 				ED35B81829A70ACD0042C207 /* ImageBootcamp.swift */,
-				ED35B81529A706890042C207 /* iconfont.ttf */,
 				ED72D3822977C44A00DE6F4D /* SwiftfullearnApp.swift */,
 				ED72D3842977C44A00DE6F4D /* ContentView.swift */,
 				ED72D3902977CACD00DE6F4D /* TextBootcamp.swift */,
@@ -211,6 +215,11 @@
 				ED8B036D2A4147C900C0305F /* BadgeBootcamp.swift */,
 				ED8B036F2A4149B700C0305F /* FocusStateBootcamp.swift */,
 				ED8B03712A414FD800C0305F /* SumbitTextFieldBootcamp.swift */,
+				B1E8E0042D5B30EB00CFDD1E /* TextEditorBootcamp.swift */,
+				B1E8E0062D5B320200CFDD1E /* ToggleBootcamp.swift */,
+				B1E8E0082D5B32A500CFDD1E /* StepperBootcamp.swift */,
+				B1E8E00A2D5B331600CFDD1E /* SliderBootcamp.swift */,
+				B1C3FA5E2DBDC58600E4016A /* NavigationStackBootcamp.swift */,
 				EDD1F0772A3FF20D00FEC978 /* OnboardingViews */,
 				ED72D3862977C44D00DE6F4D /* Assets.xcassets */,
 				ED72D3882977C44D00DE6F4D /* Preview Content */,
@@ -296,7 +305,6 @@
 			files = (
 				ED72D38A2977C44D00DE6F4D /* Preview Assets.xcassets in Resources */,
 				ED72D3872977C44D00DE6F4D /* Assets.xcassets in Resources */,
-				ED35B81629A706890042C207 /* iconfont.ttf in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -314,24 +322,28 @@
 				ED8B036C2A4145AD00C0305F /* ListSwipeActionBootcamp.swift in Sources */,
 				EDD1F07B2A3FF35F00FEC978 /* OnboardingView.swift in Sources */,
 				ED72D3952977E15C00DE6F4D /* ColorBootcamp.swift in Sources */,
+				B1C3FA5F2DBDC58600E4016A /* NavigationStackBootcamp.swift in Sources */,
 				ED1662ED2A39509300F1EA0B /* ConditionalBootcamp.swift in Sources */,
 				ED8B036A2A413FB400C0305F /* ButtonStyleBootcamp.swift in Sources */,
 				ED8B03642A4136CB00C0305F /* AsyncImageBootcamp.swift in Sources */,
+				B1E8E0052D5B30EB00CFDD1E /* TextEditorBootcamp.swift in Sources */,
 				ED8B03682A413DF500C0305F /* TextSelectionBootcamp.swift in Sources */,
 				EDD1F0762A3FEE5900FEC978 /* AppStoreBootcamp.swift in Sources */,
 				EDF952102A08DB07002E3CF7 /* BackgroundAndOverlayBootcamp.swift in Sources */,
 				EDD2EB222A3A9A6A00236EDC /* PopoverView.swift in Sources */,
 				ED1F0E3C2A171BB9008C435D /* ScrollViewBootcamp.swift in Sources */,
+				B1E8E0092D5B32A500CFDD1E /* StepperBootcamp.swift in Sources */,
+				B1E8E0072D5B320200CFDD1E /* ToggleBootcamp.swift in Sources */,
 				EDD1F0792A3FF23E00FEC978 /* IntroView.swift in Sources */,
 				ED72D3932977DAE400DE6F4D /* ShapesBootcamp.swift in Sources */,
 				ED4E18C52A3C34130029CB48 /* DatePickerBootcamp.swift in Sources */,
+				B1E8E00B2D5B331600CFDD1E /* SliderBootcamp.swift in Sources */,
 				ED35B81B29A711FA0042C207 /* FrameBootcamp.swift in Sources */,
 				ED97FB992A14794F00A7CFEB /* PaddingBootcamp.swift in Sources */,
 				ED29C2162A3D921200004FD2 /* ViewModelBootcamp.swift in Sources */,
 				ED97FB9D2A14A9BD00A7CFEB /* InitializerBootcamp.swift in Sources */,
 				ED72D3852977C44A00DE6F4D /* ContentView.swift in Sources */,
 				ED1F0E402A175979008C435D /* SafeAreaBootcamp.swift in Sources */,
-				ED35B81229A6F9FA0042C207 /* GradlientsBootcamp.swift in Sources */,
 				ED97FB9F2A14BB7F00A7CFEB /* ForEachBootcamp.swift in Sources */,
 				EDEB2E842A18AF9B0008A4F9 /* ButtonBootcamp.swift in Sources */,
 				ED35B81429A7022D0042C207 /* iconsBootcamp.swift in Sources */,
@@ -497,6 +509,7 @@
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -526,6 +539,7 @@
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
